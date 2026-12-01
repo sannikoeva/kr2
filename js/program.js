@@ -32,8 +32,8 @@ fetch('data/program.json')
 
         
         const works = `
-            <a class="btn btn-sm btn-warning" href="${PROGRAM.student.work1}">Контрольная 1</a>
-            <a class="btn btn-sm btn-warning" href="${PROGRAM.student.work2}">Контрольная 2</a>`;
+            <a class="btn btn-sm btn-warning" href="${PROGRAM.student.work1}" target="_blank">Контрольная 1</a>
+            <a class="btn btn-sm btn-warning" href="${PROGRAM.student.work2}" target="_blank">Контрольная 2</a>`;
         document.getElementById('student_info').innerHTML = personCard(PROGRAM.student, works);
 
         
