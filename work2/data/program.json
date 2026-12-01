@@ -1,0 +1,28 @@
+{
+    "program": {
+        "name": "Экономика",
+        "description": "Программа Экономика включает в себя глубокое освоение экономической теории, методов математического анализа, статистики, эконометрики, способов обработки информации, программирования и изучение иностранных языков, а также курсы прикладных финансовых и экономических дисциплин и научно-проектную работу.",
+        "site": "https://www.hse.ru/ba/economics/"
+    },
+    "student": {
+        "name": "Санникова Ева Андреевна",
+        "email": "evansannikova@edu.hse.ru",
+        "photo": "images/my_photo.png", 
+        "work1": "work1/index.html",
+        "work2": "work2/index.html"
+    },
+    "head": {
+        "role": "Руководитель образовательной программы",
+        "name": "Фамилия Имя Отчество руководителя",
+        "email": "head@example.edu",
+        "photo": "images/head.svg",
+        "page": "https://example.edu/head"
+    },
+    "manager": {
+        "role": "Менеджер образовательной программы",
+        "name": "Фамилия Имя Отчество менеджера",
+        "email": "manager@example.edu",
+        "photo": "images/manager.svg",
+        "page": "https://example.edu/manager"
+    }
+}

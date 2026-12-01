@@ -1,0 +1,82 @@
+[
+    {
+        "id": "1",
+        "title": "Круассан с маслом",
+        "vendor_code": "1101",
+        "description": "Слоёный, хрустящий, на сливочном масле",
+        "price": 120,
+        "img": "images/p1.svg"
+    },
+    {
+        "id": "2",
+        "title": "Багет французский",
+        "vendor_code": "1102",
+        "description": "Тонкая корочка и мягкий мякиш",
+        "price": 95,
+        "img": "images/p2.svg"
+    },
+    {
+        "id": "3",
+        "title": "Булочка с корицей",
+        "vendor_code": "1103",
+        "description": "Свежая, с ароматной корицей и сахаром",
+        "price": 110,
+        "img": "images/p3.svg"
+    },
+    {
+        "id": "4",
+        "title": "Пончик глазированный",
+        "vendor_code": "1104",
+        "description": "Воздушный, в шоколадной глазури",
+        "price": 80,
+        "img": "images/p4.svg"
+    },
+    {
+        "id": "5",
+        "title": "Чизкейк",
+        "vendor_code": "1105",
+        "description": "Нежный сливочный, на песочной основе",
+        "price": 260,
+        "img": "images/p5.svg"
+    },
+    {
+        "id": "6",
+        "title": "Кекс с изюмом",
+        "vendor_code": "1106",
+        "description": "Домашний, с мягким мякишем",
+        "price": 90,
+        "img": "images/p6.svg"
+    },
+    {
+        "id": "7",
+        "title": "Эклер с кремом",
+        "vendor_code": "1107",
+        "description": "Заварное тесто и ванильный крем",
+        "price": 130,
+        "img": "images/p7.svg"
+    },
+    {
+        "id": "8",
+        "title": "Ржаной хлеб",
+        "vendor_code": "1108",
+        "description": "Плотный, на закваске, с тмином",
+        "price": 70,
+        "img": "images/p8.svg"
+    },
+    {
+        "id": "9",
+        "title": "Пирог с яблоком",
+        "vendor_code": "1109",
+        "description": "Домашний, с корицей и румяной корочкой",
+        "price": 210,
+        "img": "images/p9.svg"
+    },
+    {
+        "id": "10",
+        "title": "Маффин шоколадный",
+        "vendor_code": "1110",
+        "description": "С кусочками тёмного шоколада",
+        "price": 100,
+        "img": "images/p10.svg"
+    }
+]
