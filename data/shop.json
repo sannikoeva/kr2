@@ -1,0 +1,82 @@
+[
+    {
+        "id": "1",
+        "title": "Круассан с маслом",
+        "vendor_code": "1101",
+        "description": "Слоёный и хрустящий",
+        "price": 120,
+        "img": "images/crois.jpeg"
+    },
+    {
+        "id": "2",
+        "title": "Багет французский",
+        "vendor_code": "1102",
+        "description": "Мягкий мякиш",
+        "price": 95,
+        "img": "images/baget.jpeg"
+    },
+    {
+        "id": "3",
+        "title": "Булочка с корицей",
+        "vendor_code": "1103",
+        "description": "Ароматная корица",
+        "price": 110,
+        "img": "images/koriza.jpeg"
+    },
+    {
+        "id": "4",
+        "title": "Пончик глазированный",
+        "vendor_code": "1104",
+        "description": "Воздушный",
+        "price": 80,
+        "img": "images/ponchik.jpeg"
+    },
+    {
+        "id": "5",
+        "title": "Чизкейк",
+        "vendor_code": "1105",
+        "description": "На песочной основе",
+        "price": 260,
+        "img": "images/cheezcake.jpeg"
+    },
+    {
+        "id": "6",
+        "title": "Кекс с изюмом",
+        "vendor_code": "1106",
+        "description": "С мягким мякишем",
+        "price": 90,
+        "img": "images/keks.jpeg"
+    },
+    {
+        "id": "7",
+        "title": "Эклер с кремом",
+        "vendor_code": "1107",
+        "description": "Ванильный крем",
+        "price": 130,
+        "img": "images/ekler.jpeg"
+    },
+    {
+        "id": "8",
+        "title": "Ржаной хлеб",
+        "vendor_code": "1108",
+        "description": "Плотный",
+        "price": 70,
+        "img": "images/hleb.jpeg"
+    },
+    {
+        "id": "9",
+        "title": "Пирог с яблоком",
+        "vendor_code": "1109",
+        "description": "Домашний",
+        "price": 210,
+        "img": "images/pirog.jpeg"
+    },
+    {
+        "id": "10",
+        "title": "Маффин шоколадный",
+        "vendor_code": "1110",
+        "description": "С тёмным шоколадом",
+        "price": 100,
+        "img": "images/mafin.jpeg"
+    }
+]

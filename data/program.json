@@ -1,0 +1,28 @@
+{
+    "program": {
+        "name": "Экономика",
+        "description": "Программа Экономика включает в себя глубокое освоение экономической теории, методов математического анализа, статистики, эконометрики, способов обработки информации, программирования и изучение иностранных языков, а также курсы прикладных финансовых и экономических дисциплин и научно-проектную работу.",
+        "site": "https://www.hse.ru/ba/economics/"
+    },
+    "student": {
+        "name": "Санникова Ева Андреевна",
+        "email": "evansannikova@edu.hse.ru",
+        "photo": "images/my_photo.png", 
+        "work1": "work1/index.html",
+        "work2": "work2/index.html"
+    },
+    "head": {
+        "role": "Руководитель образовательной программы",
+        "name": "Букин Кирилл Александрович",
+        "email": "bukin@edu.hse.ru",
+        "photo": "images/bukin_photo.jpeg",
+        "page": "https://www.hse.ru/org/persons/65522/"
+    },
+    "manager": {
+        "role": "Менеджер образовательной программы",
+        "name": "Макарова Галина Викторовна",
+        "email": "makarova@edu.hse.ru",
+        "photo": "images/makarova_photo.jpeg",
+        "page": "https://www.hse.ru/org/persons/222819000"
+    }
+}
